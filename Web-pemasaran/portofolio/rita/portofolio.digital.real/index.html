@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Rita</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- FILE CSS EKSTERNAL -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showPage('home')"><strong>About Me</strong></a></li>
+                <li><a href="#" onclick="showPage('pendidikan')"><strong>Pendidikan</strong></a></li>
+                <li><a href="#" onclick="showPage('skills')"><strong>Skills</strong></a></li>
+                <li><a href="#" onclick="showPage('certificate')"><strong>Certificate</strong></a></li>
+                <li><a href="#" onclick="showPage('contact')"><strong>Contact</strong></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+
+        <!-- HOME -->
+        <div id="home" class="page active">
+            <div class="intro">
+                <img src="foto.img/close up.jpg.jpg" alt="Foto Wahyu Nurita">
+                <div class="intro-text">
+                    <div class="skill-category">Perkenalan</div>
+                    <p class="skill-desc">
+                        Halo, perkenalkan nama saya Wahyu Nurita. Saya berusia 17 tahun dan saat ini duduk di kelas XI SMK Negeri 1 Nglegok, mengambil jurusan Teknik Komputer dan Jaringan (TKJ). 
+                        Saya memiliki rasa penasaran yang tinggi terhadap dunia teknologi, khususnya dalam bidang jaringan, pemrograman, dan pengelolaan sistem. 
+                        Rasa ingin tahu tersebut mendorong saya untuk terus belajar dan mengembangkan kemampuan di bidang teknologi informasi.
+                    </p>
+
+                    <div class="skill-category">Aktivitas & Ekstrakurikuler</div>
+                    <p class="skill-desc">
+                        Selain belajar di kelas, saya juga aktif dalam berbagai kegiatan ekstrakurikuler. 
+                        Saya bergabung dengan KITS (Komunitas IT SMK Negeri 1 Nglegok) untuk memperdalam pengetahuan di dunia IT melalui praktik langsung, kolaborasi, dan berbagai proyek teknologi. 
+                        Di sisi lain, saya juga mengikuti ekstrakurikuler Pramuka, karena saya menyukai kegiatan yang menantang, mengajarkan kemandirian, serta melatih kepemimpinan dan kerja sama tim.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PENDIDIKAN -->
+        <div id="pendidikan" class="page">
+            <p>Berikut merupakan perjalanan pendidikan saya yang telah membentuk dasar pengetahuan dan keterampilan saya hingga saat ini:</p>
+            <ul>
+                <li><strong>SD:</strong> UPT SD Negeri Ngoran 02 - Tahun 2021</li>
+                <li><strong>SMP:</strong> UPT SMP Negeri 1 Nglegok - Tahun 2024</li>
+                <li><strong>SMK:</strong> SMK Negeri 1 Nglegok, Jurusan Teknik Komputer dan Jaringan (TKJ) - Kelas XI (Saat Ini)</li>
+            </ul>
+        </div>
+
+        <!-- SKILLS -->
+        <div id="skills" class="page">
+            <div class="skill-category">Networking</div>
+            <p class="skill-desc">
+                Saya telah mempelajari dan memahami dasar-dasar jaringan komputer, termasuk cara mengelola serta mengonfigurasi jaringan. 
+                Saya juga memiliki pengalaman dalam melakukan konfigurasi pada perangkat jaringan, khususnya <strong>MikroTik</strong>.
+            </p>
+
+            <div class="skill-category">Sysadmin</div>
+            <p class="skill-desc">
+                Saya memiliki pengalaman sebagai <strong>system administrator</strong> menggunakan sistem operasi <strong>Debian</strong>. 
+                Saya pernah melakukan pengaturan domain serta membuat tampilan awal untuk sebuah website sederhana.
+            </p>
+        </div>
+
+        <!-- CERTIFICATE -->
+        <div id="certificate" class="page">
+            <div class="certificate-gallery">
+                <h2>Berikut adalah sertifikat yang telah saya peroleh:</h2>
+
+                <div class="error-message" id="img-error"></div>
+
+                <div class="gallery-container">
+                    <div class="certificate-item" onclick="openLightbox(0)">
+                        <img src="foto.img/Network Fundamental.jpg.jpg" alt="Sertifikat Network Fundamental;">
+                        <div class="certificate-caption">Network Fundamental - Aguna Course</div>
+                    </div>
+
+                    <div class="certificate-item" onclick="openLightbox(1)">
+                        <img src="foto.img/Linux Fundamental.jpg.jpg" alt="Sertifikat Linux Fundamental">
+                        <div class="certificate-caption">Linux Fundamental - Aguna Course</div>
+                    </div>
+
+                    <div class="certificate-item" onclick="openLightbox(2)">
+                        <img src="foto.img/Virtual Machine Fundamental.jpg.jpg" alt="Sertifikat Virtual Machine Fundamental">
+                        <div class="certificate-caption">Virtual Machine Fundamental - Aguna Course</div>
+                    </div>
+
+                    <div class="certificate-item" onclick="openLightbox(3)">
+                        <img src="foto.img/Python Fundamental.jpg.jpg" alt="Sertifikat Python Fundamental">
+                        <div class="certificate-caption">Python Fundamental - Aguna Course</div>
+                    </div>
+
+                    <div class="certificate-item" onclick="openLightbox(4)">
+                        <img src="foto.img/Simulasi Jaringan dengan PNETLab.jpg.jpg" alt="Sertifikat PNETLab">
+                        <div class="certificate-caption">Simulasi Jaringan dengan PNETLab - Aguna Course</div>
+                    </div>
+
+                    <div class="certificate-item" onclick="openLightbox(5)">
+                        <img src="foto.img/IDNID.jpg.jpg" alt="Sertifikat IDN Academy">
+                        <div class="certificate-caption">IDN Academy Goes to School Network - ID-Networkers</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div id="contact" class="page">
+            <h2>Hubungi Saya</h2>
+            <p>Klik pada ikon di bawah untuk mendapatkan informasi kontak saya</p>
+            
+            <div class="contact-container">
+
+                <div class="contact-item" onclick="openPopup('email')">
+                    <div class="contact-icon email">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-label">Email</div>
+                </div>
+
+                <div class="contact-item" onclick="openPopup('whatsapp')">
+                    <div class="contact-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="contact-label">WhatsApp</div>
+                </div>
+
+                <div class="contact-item" onclick="openPopup('instagram')">
+                    <div class="contact-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="contact-label">Instagram</div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- POPUP EMAIL -->
+    <div id="email-popup" class="popup">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup('email')">&times;</span>
+            <div class="popup-icon" style="color: #ea4335;">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <h3 class="popup-title">Email</h3>
+            <p class="popup-info">Anda dapat menghubungi saya melalui email:</p>
+            <p class="popup-info"><strong>wnurita510@gmail.com</strong></p>
+            <a href="mailto:wnurita510@gmail.com" class="popup-action">Kirim Email</a>
+        </div>
+    </div>
+
+    <!-- POPUP WHATSAPP -->
+    <div id="whatsapp-popup" class="popup">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup('whatsapp')">&times;</span>
+            <div class="popup-icon" style="color: #25d366;">
+                <i class="fab fa-whatsapp"></i>
+            </div>
+            <h3 class="popup-title">WhatsApp</h3>
+            <p class="popup-info">Anda dapat menghubungi saya melalui WhatsApp:</p>
+            <p class="popup-info"><strong>+62 85772358906</strong></p>
+            <a href="https://wa.me/085772354906" target="_blank" class="popup-action">Chat di WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- POPUP INSTAGRAM -->
+    <div id="instagram-popup" class="popup">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup('instagram')">&times;</span>
+            <div class="popup-icon" style="color: #bc1888;">
+                <i class="fab fa-instagram"></i>
+            </div>
+            <h3 class="popup-title">Instagram</h3>
+            <p class="popup-info">Ikuti saya di Instagram:</p>
+            <p class="popup-info"><strong>@ritaaa___0</strong></p>
+            <a href="https://www.instagram.com/ritaaa___0?igsh=MTYyN3VsOTR2NXZudA==" target="_blank" class="popup-action">Kunjungi Instagram</a>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img id="lightbox-img" class="lightbox-content" src="" alt="">
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+        <div class="lightbox-nav">
+            <button onclick="changeImage(-1)"><i class="fas fa-chevron-left"></i></button>
+            <button onclick="changeImage(1)"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <!-- FILE JS EKSTERNAL -->
+    <script src="script.js"></script>
+
+</body>
+</html>

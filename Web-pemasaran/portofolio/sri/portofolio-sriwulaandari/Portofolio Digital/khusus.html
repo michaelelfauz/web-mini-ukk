@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio & Biodata Sri Wulandari</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <nav>
+    <a href="#" onclick="showSlide(0)">Beranda</a>
+    <a href="#" onclick="showSlide(1)">Profil</a>
+    <a href="#" onclick="showSlide(2)">Biodata</a>
+    <a href="#" onclick="showSlide(3)">Keahlian</a>
+    <a href="#" onclick="showSlide(4)">Sertifikat</a>
+    <a href="#" onclick="showSlide(5)">Kontak</a>
+  </nav>
+
+  <!-- Beranda -->
+  <section id="home" class="active">
+    <h1>Halo, Saya Sri Wulandari</h1>
+    <img src="images/1.png" alt="Foto Wulan" class="foto-profil">
+    <p>Saya Wulan, di website ini aku mau berbagi cerita tentang diriku, pengalaman, serta skill yang aku pelajari.</p>
+  </section>
+
+  <!-- Profil -->
+  <section id="profil">
+    <div class="profil-container">
+      <div class="profil-foto">
+        <img src="images/diri.png" alt="Foto Sri Wulandari">
+      </div>
+      <div class="profil-konten">
+        <h2 class="profil-judul">Tentang Saya</h2>
+        <p class="profil-deskripsi">
+          Halo, perkenalkan saya <b>Sri Wulandari</b>, siswi <b>SMKN 1</b> jurusan <b>Teknik Komputer dan Jaringan (TKJ)</b>.  
+          Saya memiliki minat besar di bidang <b>teknologi, jaringan komputer, dan pemrograman</b>.  
+          Selain belajar di sekolah, saya juga sering berlatih secara mandiri untuk mengembangkan kemampuan.  
+          Tujuan saya adalah menjadi seseorang yang ahli dalam <b>jaringan komputer</b> dan juga memiliki kemampuan dalam <b>membangun website</b>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Biodata -->
+  <section id="biodata">
+    <div class="bio-container">
+      <div class="biodata">
+        <h1>Biodata</h1>
+        <p><b>Nama:</b> Sri Wulandari</p>
+        <p><b>Tempat, Tanggal Lahir:</b> Blitar, 16 Agustus 2008</p>
+        <p><b>Jenis Kelamin:</b> Perempuan</p>
+        <p><b>Alamat:</b> Jawa Timur, Blitar, Penataran 01/09</p>
+        <p><b>Hobi:</b> Membaca</p>
+      </div>
+      <div class="foto">
+        <img src="images/floraldress.png" alt="Foto Wulan">
+      </div>
+    </div>
+  </section>
+
+  <!-- Keahlian -->
+  <section id="skill">
+    <h2 class="judul-skill">SKILL</h2>
+    <p class="deskripsi-skill">
+      Di jurusan <b>Teknik Komputer dan Jaringan</b>, saya belajar dasar-dasar jaringan komputer, 
+      seperti melakukan <b>crimping kabel UTP</b>, konfigurasi perangkat jaringan menggunakan <b>Mikrotik</b>, 
+      serta <b>simulasi jaringan</b> dengan Cisco Packet Tracer. <br><br>
+      Fokus saya lebih ke praktik jaringan daripada perakitan komputer.
+    </p>
+    <div class="skill-images">
+      <img src="images/skil1.png" alt="Skill 1">
+      <img src="images/skill2.png" alt="Skill 2">
+      <img src="images/skil3.png" alt="Skill 3">
+      <img src="images/skil4.png" alt="Skill 4">
+    </div>
+  </section>
+
+  <!-- Sertifikat -->
+  <section id="sertifikat">
+    <h1>Sertifikat</h1>
+    <p class="sertifikat-desc">
+      Saya mengikuti beberapa pelatihan dan berhasil mendapatkan sertifikat dari beberapa lembaga resmi, di antaranya:
+    </p>
+    <div class="sertifikat-container">
+      <div class="sertifikat-card">
+        <img src="sertifikat/aguna.png" alt="Sertifikat Aguna Course" onclick="openModal(this)">
+      </div>
+      <div class="sertifikat-card">
+        <img src="sertifikat/Fortinet.png" alt="Fortinet Training" onclick="openModal(this)">
+      </div>
+      <div class="sertifikat-card">
+        <img src="sertifikat/linkedln.png" alt="LinkedIn Microsoft" onclick="openModal(this)">
+      </div>
+      <div class="sertifikat-card">
+        <img src="sertifikat/CCNA.png" alt="CCNA" onclick="openModal(this)">
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak">
+    <h1>Kontak Saya</h1>
+    <p class="deskripsi">Kalau ingin terhubung dengan saya, jangan ragu hubungi lewat media berikut ✨</p>
+    <div class="kontak-container">
+      <div class="kontak-card email">
+        <i class="fa-solid fa-envelope"></i>
+        <h3>Email</h3>
+        <p><a href="mailto:wulan.ndhari16@gmail.com" target="_blank">wulan.ndhari16@gmail.com</a></p>
+      </div>
+      <div class="kontak-card wa">
+        <i class="fa-brands fa-whatsapp"></i>
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/6285704089377" target="_blank">085704089377</a></p>
+      </div>
+      <div class="kontak-card ig">
+        <i class="fa-brands fa-instagram"></i>
+        <h3>Instagram</h3>
+        <p><a href="https://www.instagram.com/ssriwwulandari" target="_blank">@ssriwwulandari</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Sertifikat -->
+  <div id="myModal" class="modal">
+    <span class="modal-close" onclick="closeModal()">&times;</span>
+    <img id="modalImg" src="">
+    
+  </div>
+
+  <script src="style.js"></script>
+</body>
+</html>

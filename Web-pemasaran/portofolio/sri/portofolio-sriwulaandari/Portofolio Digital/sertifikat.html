@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sertifikat - Sri Wulandari</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="sertifikat" class="active">
+    <h1>Sertifikat</h1>
+    <p class="sertifikat-desc">
+      Saya mengikuti beberapa pelatihan dan berhasil mendapatkan sertifikat dari beberapa lembaga resmi, di antaranya:
+    </p>
+    <div class="sertifikat-container">
+      <div class="sertifikat-card">
+        <img src="sertifikat/aguna.png" alt="Sertifikat Aguna Course" onclick="openModal(this)">
+      </div>
+      <div class="sertifikat-card">
+        <img src="sertifikat/Fortinet.png" alt="Fortinet Training" onclick="openModal(this)">
+      </div>
+      <div class="sertifikat-card">
+        <img src="sertifikat/linkedln.png" alt="LinkedIn Microsoft" onclick="openModal(this)">
+      </div>
+      <div class="sertifikat-card">
+        <img src="sertifikat/CCNA.png" alt="CCNA" onclick="openModal(this)">
+      </div>
+    </div>
+
+    <div id="myModal" class="modal">
+      <span class="modal-close" onclick="closeModal()">&times;</span>
+      <img id="modalImg" src="">
+      <a href="sertifikat.html" class="active">Sertifikat</a>
+    </div>
+  </section>
+  <script src="style.js"></script>
+</body>
+</html>
